@@ -68,3 +68,8 @@ docker-compose up --build
 | DELETE | /api/books/{id}                | Delete book           |
 | POST   | /api/transaction/purchase      | Purchase books        |
 | GET    | /api/transaction/history       | Get history purchases |
+
+---
+
+## Access Endpoints
+OpenApi/Swagger -> http://localhost:8080/api/swagger-ui/index.html
